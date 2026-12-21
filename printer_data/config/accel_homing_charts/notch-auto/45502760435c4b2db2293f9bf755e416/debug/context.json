@@ -1,0 +1,958 @@
+{
+  "schema": "accel_homing_run_debug_v1",
+  "run": {
+    "workflow": "auto_notch",
+    "run_id": "45502760435c4b2db2293f9bf755e416",
+    "axis": "x",
+    "command": "ACCEL_HOMING_CALIBRATE",
+    "arguments": {
+      "AXIS": "X",
+      "CENTERED": "1"
+    },
+    "phase": "gentle_precontact_selection",
+    "error": {
+      "type": "CommandError",
+      "message": "accel_homing: AUTO notch: gentle pre-contact candidate rejected: frozen detector failed independent held-out acceptance; 45502760435c4b2db2293f9bf755e416:x:motion:3: insufficient cruise maximum reduction",
+      "phase": "gentle_precontact_selection",
+      "traceback": "Traceback (most recent call last):\n  File \"/home/robert/klipper/klippy/extras/accel_homing_auto.py\", line 439, in _run\n    self.select_gentle(session)\n    ~~~~~~~~~~~~~~~~~~^^^^^^^^^\n  File \"/home/robert/klipper/klippy/extras/accel_homing_auto.py\", line 997, in select_gentle\n    raise self.error(\"gentle pre-contact candidate rejected: %s\" %\n                     \"; \".join(result.get(\"reasons\", ())))\ngcode.CommandError: accel_homing: AUTO notch: gentle pre-contact candidate rejected: frozen detector failed independent held-out acceptance; 45502760435c4b2db2293f9bf755e416:x:motion:3: insufficient cruise maximum reduction\n"
+    },
+    "events": [
+      {
+        "time_unix_s": 1797881549.3704076,
+        "phase": "preflight",
+        "attempt": null
+      },
+      {
+        "time_unix_s": 1797881549.8976872,
+        "phase": "dependency_preflight",
+        "attempt": 0
+      },
+      {
+        "time_unix_s": 1797881555.374288,
+        "phase": "axis_mapping",
+        "attempt": 0
+      },
+      {
+        "time_unix_s": 1797881555.3891516,
+        "phase": "moving_noise",
+        "attempt": 0
+      },
+      {
+        "time_unix_s": 1797881575.417199,
+        "phase": "stationary_noise",
+        "attempt": 0
+      },
+      {
+        "time_unix_s": 1797881583.7508528,
+        "phase": "gentle_precontact_selection",
+        "attempt": 0
+      }
+    ],
+    "result": {
+      "result": "aborted",
+      "save_config": false,
+      "model_staged": false,
+      "saved_threshold_g": null,
+      "persistence": "not_saved",
+      "run_id": "45502760435c4b2db2293f9bf755e416",
+      "axis": "x",
+      "reason": "accel_homing: AUTO notch: gentle pre-contact candidate rejected: frozen detector failed independent held-out acceptance; 45502760435c4b2db2293f9bf755e416:x:motion:3: insufficient cruise maximum reduction",
+      "start_threshold_g": 1.0,
+      "threshold_step_g": 0.25,
+      "quiet_range_enforced": false,
+      "calibration_settle_time_s": 0.25,
+      "candidate_g": 1.0,
+      "restarts": 0,
+      "attempts": 0,
+      "attempt_limit": null,
+      "attempts_remaining": null,
+      "candidate_attempts_required": 11,
+      "recovery": {
+        "count": 0,
+        "last_return_mm_signed": null,
+        "accounting": "completed_commanded_returns",
+        "physical_position_verified": false
+      },
+      "stationary_noise": {
+        "run_id": "45502760435c4b2db2293f9bf755e416",
+        "iterations": 3,
+        "noise_metric": "raw_mapped_axis_starting_heuristic",
+        "signal_filter": {
+          "type": "disabled"
+        },
+        "impact_metric": "mapped_axis",
+        "axis_mapping": {
+          "version": 1,
+          "axis": "x",
+          "source_axis": 0,
+          "sign": 1,
+          "coordinate_frame": "configured_sensor_stream",
+          "method": "configured_axes_map_v1",
+          "configuration": {
+            "sensor_section": "adxl345",
+            "option": "axes_map",
+            "axes_map": [
+              "x",
+              "-y",
+              "-z"
+            ]
+          }
+        },
+        "noise_axis_peak_g": 0.13962974183228788,
+        "initial_threshold_source": "stationary_noise",
+        "start_threshold_g": 1.0,
+        "acquisition_faults": [],
+        "summary_paths": {}
+      },
+      "auto_notch": {
+        "phase": "raw_reference",
+        "decision": null,
+        "profile": null,
+        "threshold_g": null,
+        "analysis_status": "rejected",
+        "report_only": false,
+        "staging_requested": false,
+        "selection_source": null,
+        "candidate_frozen_before_contact": false,
+        "impact_metric": "mapped_axis",
+        "axis_mapping": {
+          "version": 1,
+          "axis": "x",
+          "source_axis": 0,
+          "sign": 1,
+          "coordinate_frame": "configured_sensor_stream",
+          "method": "configured_axes_map_v1",
+          "configuration": {
+            "sensor_section": "adxl345",
+            "option": "axes_map",
+            "axes_map": [
+              "x",
+              "-y",
+              "-z"
+            ]
+          }
+        },
+        "reference_homes": 0,
+        "fresh_homes": 0,
+        "retained_sample_limit": 500000,
+        "superseded_reference_captures": 0,
+        "retained_attempt_record_limit": 128,
+        "omitted_attempt_records": 0,
+        "artifact_directory": "/home/robert/printer_data/config/accel_homing_charts/notch-auto/45502760435c4b2db2293f9bf755e416",
+        "physical_position_verified": false
+      },
+      "artifacts": {
+        "directory": "/home/robert/printer_data/config/accel_homing_charts/notch-auto/45502760435c4b2db2293f9bf755e416",
+        "report": "/home/robert/printer_data/config/accel_homing_charts/notch-auto/45502760435c4b2db2293f9bf755e416/report.json",
+        "archive": "/home/robert/printer_data/config/accel_homing_charts/notch-auto/45502760435c4b2db2293f9bf755e416.zip",
+        "archive_snapshot": "gentle_precontact_selection"
+      }
+    },
+    "axis_mapping": {
+      "version": 1,
+      "axis": "x",
+      "source_axis": 0,
+      "sign": 1,
+      "coordinate_frame": "configured_sensor_stream",
+      "method": "configured_axes_map_v1",
+      "configuration": {
+        "sensor_section": "adxl345",
+        "option": "axes_map",
+        "axes_map": [
+          "x",
+          "-y",
+          "-z"
+        ]
+      }
+    },
+    "axis_mapping_context": {
+      "sensor": "adxl345",
+      "backend": "klipper_batch",
+      "coordinate_frame": "configured_sensor_stream",
+      "scale_id": null,
+      "scale_name": "normalized_g",
+      "count_g": 0.001,
+      "full_scale_g": 16.0,
+      "capture_axes_map": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "sensor_axes_map": [
+        [
+          0,
+          37.010297099999995
+        ],
+        [
+          1,
+          -37.010297099999995
+        ],
+        [
+          2,
+          -38.3047749
+        ]
+      ],
+      "sensor_rate_hz": 3200
+    },
+    "mapping_diagnostics": null,
+    "motion_diagnostics": {
+      "iteration": 3,
+      "stage": "completed",
+      "observed_planner_segments": [
+        {
+          "start_time_s": 236.9756454611111,
+          "duration_s": 0.04,
+          "start_velocity_mm_s": 0.0,
+          "acceleration_mm_s2": 1000.0,
+          "x_direction": 1.0,
+          "y_direction": 0.0,
+          "z_direction": 0.0
+        },
+        {
+          "start_time_s": 237.0156454611111,
+          "duration_s": 1.8350000000000002,
+          "start_velocity_mm_s": 40.0,
+          "acceleration_mm_s2": 0.0,
+          "x_direction": 1.0,
+          "y_direction": 0.0,
+          "z_direction": 0.0
+        },
+        {
+          "start_time_s": 238.8506454611111,
+          "duration_s": 0.04,
+          "start_velocity_mm_s": 40.0,
+          "acceleration_mm_s2": -1000.0,
+          "x_direction": 1.0,
+          "y_direction": 0.0,
+          "z_direction": 0.0
+        }
+      ],
+      "start_time_s": 236.97484942777777,
+      "capture_cutoff_time_s": 236.72359100555556,
+      "sample_rate_hz": 3197.4123492671874,
+      "end_time_s": 238.8906454611111,
+      "segments": [
+        {
+          "phase": "startup",
+          "axis": "x",
+          "start_time_s": 236.72359100555556,
+          "end_time_s": 236.9756454611111,
+          "start_velocity_mm_s": 0.0,
+          "acceleration_mm_s2": 0.0,
+          "description": "pre-motion startup before commanded acceleration"
+        },
+        {
+          "phase": "acceleration",
+          "axis": "x",
+          "start_time_s": 236.9756454611111,
+          "end_time_s": 237.0156454611111,
+          "start_velocity_mm_s": 0.0,
+          "acceleration_mm_s2": 1000.0
+        },
+        {
+          "phase": "cruise",
+          "axis": "x",
+          "start_time_s": 237.0156454611111,
+          "end_time_s": 238.8506454611111,
+          "start_velocity_mm_s": 40.0,
+          "acceleration_mm_s2": 0.0
+        },
+        {
+          "phase": "braking",
+          "axis": "x",
+          "start_time_s": 238.8506454611111,
+          "end_time_s": 238.8906454611111,
+          "start_velocity_mm_s": 40.0,
+          "acceleration_mm_s2": -1000.0
+        }
+      ]
+    },
+    "acquisition_faults": [],
+    "sensor": "adxl345",
+    "sensor_fault": null
+  },
+  "started": {
+    "started_utc": "2026-12-21T19:32:29.527819+00:00",
+    "host_monotonic_s": 1719.566374958,
+    "path": "/home/robert/printer_data/logs/klippy.log",
+    "offset": 1744333,
+    "inode": 7471218,
+    "device": 2050
+  },
+  "finished_host_monotonic_s": 1757.832265521,
+  "exported_utc": "2026-12-21T19:33:07.793777+00:00",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "platform": "linux",
+  "host_transport": {
+    "start": {
+      "system_stats": {
+        "sysload": 1.23095703125,
+        "cputime": 30.15538112,
+        "memavail": 3281692
+      },
+      "canbus_stats": {
+        "canbus_stats H36_combo": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        },
+        "canbus_stats cartographer": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        },
+        "canbus_stats toquecan": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        }
+      },
+      "host_monotonic_s": 1719.574854345
+    },
+    "end": {
+      "system_stats": {
+        "sysload": 1.85693359375,
+        "cputime": 48.195551671,
+        "memavail": 3214316
+      },
+      "canbus_stats": {
+        "canbus_stats H36_combo": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        },
+        "canbus_stats cartographer": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        },
+        "canbus_stats toquecan": {
+          "rx_error": 0,
+          "tx_error": 0,
+          "tx_retries": 0,
+          "bus_state": "active"
+        }
+      },
+      "host_monotonic_s": 1756.9984651
+    },
+    "end_scope": "before_archive_export"
+  },
+  "host": {
+    "board_model": "Raspberry Pi 4 Model B Rev 1.2",
+    "logical_cpu_count": 4,
+    "software_version": "v0.14.0-0-gc9559fa0-dirty",
+    "git_version": null,
+    "cpu_info": "4 core ?"
+  },
+  "printer_state": [
+    "Printer is ready",
+    "ready"
+  ],
+  "errors": {},
+  "log": {
+    "file": "debug/klippy.log",
+    "run_bytes_available": 62214,
+    "byte_limit": 2097152,
+    "gaps": [],
+    "segments": [
+      {
+        "source": "klippy.log",
+        "offset": 1744333,
+        "bytes": 62214
+      }
+    ]
+  },
+  "effective_config_sections": {
+    "mcu": {
+      "serial": "/dev/serial/by-id/usb-Klipper_stm32f446xx_440057000251313133353932-if00",
+      "baud": 250000,
+      "restart_method": "command"
+    },
+    "mcu h36_combo": {
+      "canbus_uuid": "17df9281fbb8",
+      "canbus_interface": "can0"
+    },
+    "mcu cartographer": {
+      "canbus_uuid": "34c12c841d78",
+      "canbus_interface": "can0"
+    },
+    "mcu toquecan": {
+      "canbus_uuid": "c57e72b4e533",
+      "canbus_interface": "can0"
+    },
+    "cartographer": {
+      "mcu": "cartographer",
+      "x_offset": 0.0,
+      "y_offset": 22.0,
+      "z_backlash": 0.00684,
+      "travel_speed": 50,
+      "lift_speed": 5,
+      "verbose": true,
+      "register_as_probe": true
+    },
+    "stepper_z": {
+      "endstop_pin": "probe:z_virtual_endstop",
+      "microsteps": 32,
+      "position_min": -5.0,
+      "position_max": 260.0,
+      "homing_speed": 8.0,
+      "second_homing_speed": 3.0,
+      "homing_retract_speed": 8.0,
+      "homing_retract_dist": 0.0,
+      "homing_positive_dir": false,
+      "step_pin": "PF9",
+      "dir_pin": "PF10",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [
+        [
+          80.0,
+          16.0
+        ]
+      ],
+      "enable_pin": "!PG2"
+    },
+    "adxl345": {
+      "axes_map": [
+        "x",
+        "-y",
+        "-z"
+      ],
+      "rate": 3200,
+      "cs_pin": "cartographer:PA3",
+      "spi_speed": 5000000,
+      "spi_bus": "spi1"
+    },
+    "tmc2209 extruder": {
+      "uart_pin": "H36_combo:PC14",
+      "uart_address": 0,
+      "run_current": 0.6,
+      "hold_current": 2.0,
+      "sense_resistor": 0.11,
+      "interpolate": true,
+      "stealthchop_threshold": 0.0,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 0,
+      "driver_tbl": 2,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_iholddelay": 8,
+      "driver_pwm_ofs": 36,
+      "driver_pwm_grad": 14,
+      "driver_pwm_freq": 1,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 8,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 20,
+      "driver_sgthrs": 0
+    },
+    "tmc5160 stepper_x": {
+      "cs_pin": "PD11",
+      "spi_speed": 4000000,
+      "spi_software_sclk_pin": "PA5",
+      "spi_software_miso_pin": "PA6",
+      "spi_software_mosi_pin": "PA7",
+      "run_current": 1.9,
+      "hold_current": 10.0,
+      "sense_resistor": 0.075,
+      "interpolate": true,
+      "driver_mslut0": 2863314260,
+      "driver_mslut1": 1251300522,
+      "driver_mslut2": 608774441,
+      "driver_mslut3": 269500962,
+      "driver_mslut4": 4227858431,
+      "driver_mslut5": 3048961917,
+      "driver_mslut6": 1227445590,
+      "driver_mslut7": 4211234,
+      "driver_w0": 2,
+      "driver_w1": 1,
+      "driver_w2": 1,
+      "driver_w3": 1,
+      "driver_x1": 128,
+      "driver_x2": 255,
+      "driver_x3": 255,
+      "driver_start_sin": 0,
+      "driver_start_sin90": 247,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 2,
+      "driver_fd3": 0,
+      "driver_disfdcc": 0,
+      "driver_chm": 0,
+      "driver_tbl": 2,
+      "driver_vhighfs": 0,
+      "driver_vhighchm": 0,
+      "driver_tpfd": 4,
+      "driver_diss2g": 0,
+      "driver_diss2vs": 0,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_sgt": 0,
+      "driver_sfilt": 0,
+      "driver_drvstrength": 0,
+      "driver_bbmclks": 4,
+      "driver_bbmtime": 0,
+      "driver_filt_isense": 0,
+      "driver_iholddelay": 6,
+      "driver_pwm_ofs": 30,
+      "driver_pwm_grad": 0,
+      "driver_pwm_freq": 0,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 4,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 10
+    },
+    "stepper_x": {
+      "microsteps": 32,
+      "endstop_pin": "accel_homing:x",
+      "position_endstop": 300.0,
+      "position_min": 0.0,
+      "position_max": 300.0,
+      "homing_speed": 40.0,
+      "second_homing_speed": 20.0,
+      "homing_retract_speed": 40.0,
+      "homing_retract_dist": 0.0,
+      "homing_positive_dir": true,
+      "step_pin": "PG0",
+      "dir_pin": "PG1",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [],
+      "enable_pin": "!PF15"
+    },
+    "tmc5160 stepper_y": {
+      "cs_pin": "PC6",
+      "spi_speed": 4000000,
+      "spi_software_sclk_pin": "PA5",
+      "spi_software_miso_pin": "PA6",
+      "spi_software_mosi_pin": "PA7",
+      "run_current": 1.9,
+      "hold_current": 10.0,
+      "sense_resistor": 0.075,
+      "interpolate": true,
+      "driver_mslut0": 2863314260,
+      "driver_mslut1": 1251300522,
+      "driver_mslut2": 608774441,
+      "driver_mslut3": 269500962,
+      "driver_mslut4": 4227858431,
+      "driver_mslut5": 3048961917,
+      "driver_mslut6": 1227445590,
+      "driver_mslut7": 4211234,
+      "driver_w0": 2,
+      "driver_w1": 1,
+      "driver_w2": 1,
+      "driver_w3": 1,
+      "driver_x1": 128,
+      "driver_x2": 255,
+      "driver_x3": 255,
+      "driver_start_sin": 0,
+      "driver_start_sin90": 247,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 2,
+      "driver_fd3": 0,
+      "driver_disfdcc": 0,
+      "driver_chm": 0,
+      "driver_tbl": 2,
+      "driver_vhighfs": 0,
+      "driver_vhighchm": 0,
+      "driver_tpfd": 4,
+      "driver_diss2g": 0,
+      "driver_diss2vs": 0,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_sgt": 0,
+      "driver_sfilt": 0,
+      "driver_drvstrength": 0,
+      "driver_bbmclks": 4,
+      "driver_bbmtime": 0,
+      "driver_filt_isense": 0,
+      "driver_iholddelay": 6,
+      "driver_pwm_ofs": 30,
+      "driver_pwm_grad": 0,
+      "driver_pwm_freq": 0,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 4,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 10
+    },
+    "stepper_y": {
+      "microsteps": 32,
+      "endstop_pin": "accel_homing:y",
+      "position_endstop": 307.0,
+      "position_min": 0.0,
+      "position_max": 307.0,
+      "homing_speed": 40.0,
+      "second_homing_speed": 20.0,
+      "homing_retract_speed": 40.0,
+      "homing_retract_dist": 0.0,
+      "homing_positive_dir": true,
+      "step_pin": "PF11",
+      "dir_pin": "PG3",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [],
+      "enable_pin": "!PG5"
+    },
+    "tmc2209 stepper_z": {
+      "uart_pin": "PF2",
+      "uart_address": 0,
+      "run_current": 1.4,
+      "hold_current": 2.0,
+      "sense_resistor": 0.11,
+      "interpolate": true,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 0,
+      "driver_tbl": 2,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_iholddelay": 8,
+      "driver_pwm_ofs": 36,
+      "driver_pwm_grad": 14,
+      "driver_pwm_freq": 1,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 8,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 20,
+      "driver_sgthrs": 0
+    },
+    "tmc2209 stepper_z1": {
+      "uart_pin": "PE4",
+      "uart_address": 0,
+      "run_current": 1.4,
+      "hold_current": 2.0,
+      "sense_resistor": 0.11,
+      "interpolate": true,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 0,
+      "driver_tbl": 2,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_iholddelay": 8,
+      "driver_pwm_ofs": 36,
+      "driver_pwm_grad": 14,
+      "driver_pwm_freq": 1,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 8,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 20,
+      "driver_sgthrs": 0
+    },
+    "stepper_z1": {
+      "microsteps": 32,
+      "step_pin": "PC13",
+      "dir_pin": "!PF0",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [
+        [
+          80.0,
+          16.0
+        ]
+      ],
+      "enable_pin": "!PF1"
+    },
+    "tmc2209 stepper_z2": {
+      "uart_pin": "PE1",
+      "uart_address": 0,
+      "run_current": 1.4,
+      "hold_current": 2.0,
+      "sense_resistor": 0.11,
+      "interpolate": true,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 0,
+      "driver_tbl": 2,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_iholddelay": 8,
+      "driver_pwm_ofs": 36,
+      "driver_pwm_grad": 14,
+      "driver_pwm_freq": 1,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 8,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 20,
+      "driver_sgthrs": 0
+    },
+    "stepper_z2": {
+      "microsteps": 32,
+      "step_pin": "PE2",
+      "dir_pin": "PE3",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [
+        [
+          80.0,
+          16.0
+        ]
+      ],
+      "enable_pin": "!PD4"
+    },
+    "tmc2209 stepper_z3": {
+      "uart_pin": "PD3",
+      "uart_address": 0,
+      "run_current": 1.4,
+      "hold_current": 2.0,
+      "sense_resistor": 0.11,
+      "interpolate": true,
+      "driver_multistep_filt": true,
+      "driver_toff": 3,
+      "driver_hstrt": 5,
+      "driver_hend": 0,
+      "driver_tbl": 2,
+      "driver_semin": 0,
+      "driver_seup": 0,
+      "driver_semax": 0,
+      "driver_sedn": 0,
+      "driver_seimin": 0,
+      "driver_iholddelay": 8,
+      "driver_pwm_ofs": 36,
+      "driver_pwm_grad": 14,
+      "driver_pwm_freq": 1,
+      "driver_pwm_autoscale": true,
+      "driver_pwm_autograd": true,
+      "driver_freewheel": 0,
+      "driver_pwm_reg": 8,
+      "driver_pwm_lim": 12,
+      "driver_tpowerdown": 20,
+      "driver_sgthrs": 0
+    },
+    "stepper_z3": {
+      "microsteps": 32,
+      "step_pin": "PE6",
+      "dir_pin": "!PA14",
+      "rotation_distance": 40.0,
+      "full_steps_per_rotation": 200,
+      "gear_ratio": [
+        [
+          80.0,
+          16.0
+        ]
+      ],
+      "enable_pin": "!PE0"
+    },
+    "accel_homing": {
+      "accel_chip": "adxl345",
+      "beacon": "beacon",
+      "threshold": 8.0,
+      "x_threshold": 8.0,
+      "y_threshold": 8.0,
+      "x_impact_sign": 0,
+      "y_impact_sign": 0,
+      "cruise_threshold": 0.0,
+      "x_cruise_threshold": 0.0,
+      "y_cruise_threshold": 0.0,
+      "homing_accel": 1000.0,
+      "back_off_dist": 5.0,
+      "x_back_off_dist": 5.0,
+      "y_back_off_dist": 5.0,
+      "min_home_dist": 0.0,
+      "x_min_home_dist": 0.0,
+      "y_min_home_dist": 0.0,
+      "confirm_dist": 10.0,
+      "x_confirm_dist": 10.0,
+      "y_confirm_dist": 10.0,
+      "max_push": 0.0,
+      "x_max_push": 0.0,
+      "y_max_push": 0.0,
+      "baseline_batches": 25,
+      "baseline_time": 0.1,
+      "baseline_noise_floor": 0.7,
+      "enable_settle_time": 0.25,
+      "stream_timeout": 0.05,
+      "travel_margin": 1.1,
+      "watchdog_margin": 0.15,
+      "stream_interval": 0.005,
+      "max_sample_age": 0.07,
+      "min_sample_rate": 1000.0,
+      "sensor_range": 16.0,
+      "notch_frequency": 0.0,
+      "notch_q": 10.0,
+      "x_notch_frequency": 0.0,
+      "x_notch_q": 10.0,
+      "y_notch_frequency": 0.0,
+      "y_notch_q": 10.0,
+      "gentle_homing": true,
+      "model": "default",
+      "calibration_start_threshold": 1.0,
+      "calibration_step": 0.25,
+      "calibration_confirm_timeout": 300.0,
+      "calibration_travel_tolerance": 0.2,
+      "workflow_reposition_speed": 50.0,
+      "calibration_settle_time": 0.25,
+      "charts_directory": "/home/robert/printer_data/config/accel_homing_charts"
+    },
+    "printer": {
+      "kinematics": "corexy",
+      "max_velocity": 800.0,
+      "max_accel": 6200.0,
+      "minimum_cruise_ratio": 0.5,
+      "square_corner_velocity": 5.0,
+      "max_z_velocity": 20.0,
+      "max_z_accel": 1550.0
+    }
+  },
+  "mcus": {
+    "mcu": {
+      "mcu_version": "v0.13.0-820-g0cee841e",
+      "mcu_build_versions": "gcc: (15:14.2.rel1-1) 14.2.1 20241119 binutils: (2.44-3+23+b2) 2.44",
+      "last_stats": {
+        "mcu_awake": 0.002,
+        "mcu_task_avg": 1e-05,
+        "mcu_task_stddev": 1.5e-05,
+        "bytes_write": 119847,
+        "bytes_read": 64705,
+        "bytes_retransmit": 0,
+        "bytes_invalid": 0,
+        "send_seq": 2831,
+        "receive_seq": 2831,
+        "retransmit_seq": 0,
+        "srtt": 0.0,
+        "rttvar": 0.0,
+        "rto": 0.025,
+        "ready_bytes": 0,
+        "upcoming_bytes": 0,
+        "freq": 179999770
+      }
+    },
+    "mcu H36_combo": {
+      "mcu_version": "v0.13.0-820-g0cee841e",
+      "mcu_build_versions": "gcc: (15:14.2.rel1-1) 14.2.1 20241119 binutils: (2.44-3+23+b2) 2.44",
+      "last_stats": {
+        "mcu_awake": 0.028,
+        "mcu_task_avg": 2.9e-05,
+        "mcu_task_stddev": 5.7e-05,
+        "bytes_write": 139538,
+        "bytes_read": 158452,
+        "bytes_retransmit": 0,
+        "bytes_invalid": 0,
+        "send_seq": 10904,
+        "receive_seq": 10904,
+        "retransmit_seq": 0,
+        "srtt": 0.002,
+        "rttvar": 0.0,
+        "rto": 0.025,
+        "ready_bytes": 0,
+        "upcoming_bytes": 0,
+        "freq": 64000809,
+        "adj": 64001188
+      }
+    },
+    "mcu cartographer": {
+      "mcu_version": "CARTOGRAPHER V3 6.1.0",
+      "mcu_build_versions": "",
+      "last_stats": {
+        "mcu_awake": 0.747,
+        "mcu_task_avg": 3.7e-05,
+        "mcu_task_stddev": 2.7e-05,
+        "bytes_write": 15318,
+        "bytes_read": 340826,
+        "bytes_retransmit": 0,
+        "bytes_invalid": 0,
+        "send_seq": 2214,
+        "receive_seq": 2214,
+        "retransmit_seq": 0,
+        "srtt": 0.002,
+        "rttvar": 0.001,
+        "rto": 0.025,
+        "ready_bytes": 0,
+        "upcoming_bytes": 0,
+        "freq": 47997849,
+        "adj": 47998720
+      }
+    },
+    "mcu toquecan": {
+      "mcu_version": "v0.13.0-820-g0cee841e",
+      "mcu_build_versions": "gcc: (15:14.2.rel1-1) 14.2.1 20241119 binutils: (2.44-3+23+b2) 2.44",
+      "last_stats": {
+        "mcu_awake": 0.356,
+        "mcu_task_avg": 1.6e-05,
+        "mcu_task_stddev": 5e-06,
+        "bytes_write": 3584,
+        "bytes_read": 13200,
+        "bytes_retransmit": 0,
+        "bytes_invalid": 0,
+        "send_seq": 560,
+        "receive_seq": 560,
+        "retransmit_seq": 0,
+        "srtt": 0.001,
+        "rttvar": 0.0,
+        "rto": 0.025,
+        "ready_bytes": 0,
+        "upcoming_bytes": 0,
+        "freq": 47998099,
+        "adj": 47998129
+      }
+    }
+  },
+  "installed_sha256": {
+    "accel_homing_workflows.py": "35365172840c9e916ec111ad33503e630e2040943b3d498da15832bc361858cf",
+    "beacon_accel_homing.py": "1889a50b7e7f00993bf55939813cb872fa171d834cd813acb0e7f7aaf95358c8",
+    "accel_homing_backends.py": "3d88d014d042975bd1ed19e39cdb1b928ba1d4816e2223889972090979e699d8",
+    "accel_homing_auto.py": "e4cb3e58b6b89494379fe9cd530fd1ed7c5c2b53623e20fb861bf888606b841a",
+    "accel_homing_auto_notch.py": "952fe60d7889451e3f16fffc7cde67daebece92cb09910b62a592aed144b263a",
+    "accel_homing_filter.py": "925687bd10a8bf09b59d602d05d45c131d10a2a7b51a16b1fae20c4d0db9d964",
+    "accel_homing_troubleshoot.py": "ac353c5b6bb7a930ece872be163c8dc5c4286393df44415e199051cdc9473d6b",
+    "accel_homing_experiment.py": "fade94762b4e514385ed0f101eb01749bcb83504651885e4b9634fd6d902e811",
+    "accel_homing_axes.py": "4c1448f74dbfcb323a9681b752e3c49fdadfd7921d17c535c51dcdbc2bfc23fa",
+    "accel_homing_config.py": "e2cadff16c11b0d9542970e588fa614ae1b208497c32b8d8922e71bf8e02dbc7",
+    "accel_homing_model.py": "32dc4f2b11f76830c0b5ed0f9a20ed1d2725791601c254871a599f303668df9b",
+    "accel_homing_charts.py": "a5777ef37f029f73ce439c57c322e04cb5005a38db95cf885a662fc6836cc208",
+    "accel_homing_stop.py": "9f9908b3db00021d10edc731c9d2e5515667153917f14d607763fad3c6685ee7",
+    "accel_homing_find_size.py": "1f89a1c22bafe9ea18a6dd14a2d83460e5ad7fe387a64ca0626002085f7622e0"
+  }
+}

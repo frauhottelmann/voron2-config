@@ -1,0 +1,1 @@
+{"workflow":"auto_notch","run_id":"45502760435c4b2db2293f9bf755e416","axis":"x","command":"ACCEL_HOMING_CALIBRATE","arguments":{"AXIS":"X","CENTERED":"1"},"phase":"preflight","status":"starting"}

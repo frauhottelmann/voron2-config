@@ -1,12 +1,9 @@
 {
   "config": "/home/robert/printer_data/config/printer.cfg",
-  "pid": 2940,
-  "previous_pid": 799,
   "repo": "/home/robert/klipper",
-  "restart_attempted": true,
+  "restart_attempted": false,
   "service": "klipper.service",
-  "start_time": "73253",
-  "status": "restarted",
-  "updated_utc": "2026-12-21T19:16:02.619337+00:00",
+  "status": "pending",
+  "updated_utc": "2026-12-21T19:29:20.025350+00:00",
   "version": 1
 }

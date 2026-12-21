@@ -4,10 +4,10 @@
   "service": "moonraker.service",
   "config": "/home/robert/printer_data/config/moonraker.conf",
   "instance": "e03a3cc54bb837c6",
-  "registration_sha256": "b29f3263d5d89910b5be0c775f30c448b4019bd777f025a397c72e0feb015d9d",
+  "registration_sha256": "7745a4cbcb0d1a3342befa9619e8558ba78e9d5608d2d15214c32aa15f979e28",
   "process": {
-    "pid": 2916,
-    "start_time": "73196",
+    "pid": 8450,
+    "start_time": "152989",
     "service": "moonraker.service",
     "service_scope": "system"
   }

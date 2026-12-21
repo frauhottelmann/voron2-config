@@ -1,0 +1,9 @@
+{
+  "config": "/home/robert/printer_data/config/printer.cfg",
+  "repo": "/home/robert/klipper",
+  "restart_attempted": false,
+  "service": "klipper.service",
+  "status": "pending",
+  "updated_utc": "2026-12-21T19:16:02.123838+00:00",
+  "version": 1
+}

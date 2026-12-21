@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "status": "restarted",
+  "service": "moonraker.service",
+  "config": "/home/robert/printer_data/config/moonraker.conf",
+  "instance": "e03a3cc54bb837c6",
+  "registration_sha256": "b29f3263d5d89910b5be0c775f30c448b4019bd777f025a397c72e0feb015d9d",
+  "process": {
+    "pid": 2916,
+    "start_time": "73196",
+    "service": "moonraker.service",
+    "service_scope": "system"
+  }
+}

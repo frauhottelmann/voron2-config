@@ -1,0 +1,8 @@
+{
+  "python_executable": "/home/robert/klippy-env/bin/python",
+  "dependency_directory": "/home/robert/accel_homing/.plot-deps/cpython-313-7c3941c78110",
+  "returncode": 0,
+  "input_bytes": 18,
+  "output_bytes": 125,
+  "preflight": true
+}
